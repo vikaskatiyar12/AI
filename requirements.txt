@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+langgraph
+python-dotenv
+requests
+beautifulsoup4
+lxml
+streamlit
+chromadb
+sentence-transformers
+pypdf
+numpy
+pydantic
+tavily-python
